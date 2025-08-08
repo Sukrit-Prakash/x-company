@@ -1,0 +1,55 @@
+.projects {
+  margin-bottom: 4rem;
+}
+.projects h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: var(--secondary);
+  margin-bottom: 2rem;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+.card {
+  background: var(--accent);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 2rem 1.5rem;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+.img {
+  width: 100%;
+  max-width: 80px;
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  background: #222;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.card h3 {
+  color: var(--text);
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+.features {
+  list-style: disc inside;
+  color: var(--muted);
+  font-size: 1rem;
+  margin: 0 0 0.5rem 0;
+  padding: 0 0 0 1rem;
+}
+.tech {
+  color: var(--secondary);
+  font-size: 0.98rem;
+  margin-bottom: 0.5rem;
+}
+.impact {
+  color: var(--muted);
+  font-size: 0.97rem;
+  font-style: italic;
+} 
