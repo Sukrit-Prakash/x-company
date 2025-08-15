@@ -1,0 +1,76 @@
+
+
+.process {
+  background: linear-gradient(
+    to right, 
+    rgba(202, 220, 108, 0.8),   /* Purple with opacity */
+    rgba(114, 116, 121, 0.8)    /* Blue with opacity */
+  );
+  padding: 60px 20px;
+      /* url('https://www.google.com/imgres?q=load%20balancer%20image%20services%20image%20url&imgurl=https%3A%2F%2Fwww.appviewx.com%2Fwp-content%2Fuploads%2F2021%2F01%2FApplication-Load-Balancing.png&imgrefurl=https%3A%2F%2Fwww.appviewx.com%2Feducation-center%2Fload-balancer-and-types%2F&docid=vAEHP9dydxkaVM&tbnid=rCmdU62g1kpLkM&vet=12ahUKEwj96dnOoY2PAxWMa2wGHThGEY0QM3oECBkQAA..i&w=1600&h=552&hcb=2&ved=2ahUKEwj96dnOoY2PAxWMa2wGHThGEY0QM3oECBkQAA') no-repeat center/cover; */
+
+}
+
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.sectionTitle {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-bottom: 50px;
+}
+
+.processSteps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+}
+
+.step {
+  /* background: rgb(149, 194, 184);
+   */
+   background: rgba(192, 201, 199, 0.3); /* 40% opacity */
+  border-radius: 15px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.08);
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.6s ease-out;
+  backdrop-filter: blur(20px); /* glass effect */
+}
+
+.stepNumber {
+  background: linear-gradient(135deg, #c1caaf, #636559);
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+  width: 50px;
+  height: 50px;
+  margin: 0 auto 15px auto;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.step h3 {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.step p {
+  font-size: 0.95rem;
+  margin-top: 8px;
+  color: #555;
+}

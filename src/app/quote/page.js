@@ -147,16 +147,16 @@ export default function Quote() {
                 <h2 className={styles.formTitle}>Project Details</h2>
                 <div className={styles.vspace}>
                   <div>
-                    <label className={styles.label}>What type of app do you want to build? *</label>
+                    <label className={styles.label}>What type of app or website do you want to build? *</label>
                     <div className={styles.grid2}>
                       {[
-                        'E-commerce App',
-                        'Social Media App',
-                        'Business/Productivity App',
-                        'Health & Fitness App',
-                        'Education App',
-                        'Entertainment App',
-                        'Food & Restaurant App',
+                        'E-commerce ',
+                        'Social Media Marketing',
+                        'Business/Productivity ',
+                        'Health & Fitness ',
+                        'Education ',
+                        'Entertainment ',
+                        'Food & Restaurant',
                         'Other'
                       ].map(type => (
                         <label key={type} className={styles.radioCard}>
@@ -174,7 +174,7 @@ export default function Quote() {
                     </div>
                   </div>
                   <div>
-                    <label className={styles.label}>Which platforms do you need? *</label>
+                    <label className={styles.label}>Which platforms do you need in case of App ? *</label>
                     <div className={styles.grid3}>
                       {['iOS', 'Android', 'Both (React Native)'].map(platform => (
                         <label key={platform} className={styles.checkboxCard}>
